@@ -94,3 +94,8 @@ flowchart LR
 - [ ] NAC/VMFR tenant flags either moved to the operator namespace or
       accepted as `OperandNotAllowed`
 - [ ] Stale CRBs from removed installs observed and deleted by cleanup
+
+Once the last extra install is gone and the checklist above is green, what
+remains is the steady state the install now runs in — the invariants enforced
+at every reconcile.
+[Next: allnamespaces-design.md](allnamespaces-design.md)

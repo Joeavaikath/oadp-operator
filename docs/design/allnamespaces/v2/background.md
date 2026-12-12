@@ -107,3 +107,8 @@ OADP 1.7 adds the dual-mode install, `OPERATOR_NAMESPACE`, the missing NAC
 ClusterRoles/CRBs. AllNamespaces adds no new permission *rules*; it changes
 which RBAC objects OLM creates and binds, and which identities OADP creates
 for tenants.
+
+That is the whole case for why this has to be built. The engineering answer
+to the problem above starts with the one gap OLM refuses to close: the
+operator's per-namespace identity model.
+[Next: allnamespaces-design.md](allnamespaces-design.md)

@@ -105,3 +105,7 @@ Tenant runs arbitrary image as velero with cluster-admin RBAC | `unsupportedOver
 Tenant snapshot-deletes admin-namespace data | DPT may only target PVCs in its own namespace (outside operator namespace)
 Non-admin backup exfiltration via NAC | NAC/VMFR are operator-namespace-only; tenants get `OperandNotAllowed`
 Stale CRB grants tenant cluster access after offboarding | allowlist removal revokes the namespace's workload CRBs within one reconcile
+
+The math is done; the question that remains is procedural: how an existing
+multi-install customer gets from here to one operator.
+[Next: multi-install-migration.md](multi-install-migration.md)
